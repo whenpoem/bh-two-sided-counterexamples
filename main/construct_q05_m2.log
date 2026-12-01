@@ -1,0 +1,8 @@
+q=0.05 K=220 m1=2: n_gl=6 optimum FDR/q = 1.0000161308 at mu=4.563563 b0=0.271154  (360s)
+  engine n_gl=12: 1.000016127365
+  positive-definite version b1=0.999: 0.999996587855
+  upward n_gl=6: 1.000016127365  (536s)
+q=0.05 K=219 m1=2: n_gl=6 optimum FDR/q = 0.9999810520 at mu=4.562346 b0=0.271266  (342s)
+  engine n_gl=12: 0.999981048561
+  positive-definite version b1=0.999: 0.999961494297
+  upward n_gl=6: 0.999981048561  (511s)

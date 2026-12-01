@@ -1,0 +1,15 @@
+K=150 m1=1 q=1/100 mu=5.1961 b=0.3240 delta=0.0001 Ymax=7.0 mode=lower: cells=140073 dropped=0 Delta=1.776e-15 adj=6.167e-13 raw=1.00096750964e-02 FDR lower bound = 1.00096750858e-02  FDR/q = 1.0009675086  (0s)
+K=400 m1=1 q=1/20 mu=4.775866 b=0.222191 delta=5e-05 Ymax=7.0 mode=lower: cells=280295 dropped=0 Delta=1.776e-15 adj=1.646e-11 raw=5.00466426259e-02 FDR lower bound = 5.00466425594e-02  FDR/q = 1.0009328512  (0s)
+K=86 m1=1 q=1/1000 mu=6.212166948980419 b=0.43952739322924966 delta=5e-06 Ymax=7.0 mode=lower: cells=2800042 dropped=0 Delta=3.553e-15 adj=2.683e-14 raw=1.00003580821e-03 FDR lower bound = 1.00003580718e-03  FDR/q = 1.0000358072  (1s)
+K=124 m1=1 q=1/100 mu=5.15204 b=0.328745 delta=5e-06 Ymax=7.0 mode=lower: cells=2800060 dropped=0 Delta=1.776e-15 adj=4.233e-13 raw=1.00002683636e-02 FDR lower bound = 1.00002683532e-02  FDR/q = 1.0000268353  (1s)
+K=100 m1=2 q=1.0679e-4 mu=7.310522019665308 b=0.5391889564524895 delta=0.0001 Ymax=8.0 mode=lower: cells=160046 dropped=0 Delta=3.553e-15 adj=7.265e-15 raw=1.07105302006e-04 FDR lower bound = 1.07105301892e-04  FDR/q = 1.0029525414  (0s)
+=== G (re-aggregated with crit_adjust) 2026-11-27 15:09:22
+K=237 m1=1 q=1/20 mu=4.640486 b=0.231594 delta=0.0001 Ymax=7.0 mode=lower: cells=14253563 dropped=0 Delta=1.776e-15 adj=5.770e-12 raw=5.00004079269e-02 FDR lower bound = 5.00004078711e-02  FDR/q = 1.0000081574
+=== I (run with crit_adjust, from certarb_results.log)
+K=220 m1=2 q=1/20 mu=4.563563 b=0.271154 delta=0.0001 Ymax=7.0 mode=lower: cells=14094831 dropped=0 Delta=1.776e-15 adj=4.977e-12 raw=5.00005057559e-02 FDR lower bound = 5.00005057009e-02  FDR/q = 1.0000101140  (7358s)
+=== A (re-aggregated with crit_adjust) 2026-11-27 15:12:26
+K=100 m1=1 q=1/1000 mu=6.24122827558536 b=0.435368701424218 delta=0.0001 Ymax=7.0 mode=lower: cells=140051 dropped=0 Delta=3.553e-15 adj=3.564e-14 raw=1.00128766864e-03 FDR lower bound = 1.00128766760e-03  FDR/q = 1.0012876676  (0s)
+=== C (re-aggregated with crit_adjust) 2026-11-27 15:12:26
+K=60 m1=1 q=3.7004e-12 mu=13.5 b=0.7929783151673631 delta=0.0001 Ymax=9.5 mode=lower: cells=190029 dropped=0 Delta=3.553e-15 adj=3.128e-22 raw=3.70632260737e-12 FDR lower bound = 3.70632260335e-12  FDR/q = 1.0016005306  (0s)
+=== D (run with crit_adjust and deltas_D.json, --split 0.25; from certarb_results3.log line 23)
+K=44 m1=1 q=1.5084e-133 mu=48.92553491439938 b=0.9772385088179252 delta=0.0001 Ymax=27.0 mode=lower: cells=606701 dropped=0 Delta=1.421e-14 adj=2.890e-141 raw=1.50855298306e-133 FDR lower bound = 1.50855295266e-133  FDR/q = 1.0001014006  (128s)

@@ -1,0 +1,47 @@
+  q=0.01 K=60: max half-window 0.992285 at b=0.3479
+  q=0.05 K=60: max half-window 0.988684 at b=0.2657
+  q=0.02 K=60: max half-window 0.990884 at b=0.3152
+  q=0.05 K=90: max half-window 0.993856 at b=0.2517
+  q=0.1 K=60: max half-window 0.986975 at b=0.2201
+  q=0.01 K=90: max half-window 0.997351 at b=0.3358
+  q=0.02 K=90: max half-window 0.995982 at b=0.3033
+  q=0.05 K=135: max half-window 0.997230 at b=0.2427
+  q=0.1 K=90: max half-window 0.992227 at b=0.2100
+  q=0.01 K=135: max half-window 1.000611 at b=0.3245
+  q=0.02 K=135: max half-window 0.999278 at b=0.2925
+  q=0.01 K=112: max half-window 0.999290 at b=0.3320
+  q=0.1 K=135: max half-window 0.995675 at b=0.2012
+  q=0.05 K=202: max half-window 0.999398 at b=0.2337
+  q=0.01 K=123: max half-window 0.999983 at b=0.3260
+  q=0.01 K=129: max half-window 1.000313 at b=0.3252
+  q=0.02 K=202: max half-window 1.001373 at b=0.2840
+  q=0.01 K=126: max half-window 1.000152 at b=0.3256
+  q=0.01 K=124: max half-window 1.000041 at b=0.3259
+q=0.01: smallest K with half-window bound > 1 = 124
+  q=0.1 K=202: max half-window 0.997915 at b=0.1933
+  q=0.02 K=168: max half-window 1.000530 at b=0.2867
+  q=0.02 K=151: max half-window 0.999954 at b=0.2883
+  q=0.02 K=159: max half-window 1.000242 at b=0.2876
+  q=0.05 K=303: max half-window 1.000793 at b=0.2281
+  q=0.02 K=155: max half-window 1.000102 at b=0.2879
+  q=0.02 K=153: max half-window 1.000029 at b=0.2881
+  q=0.02 K=152: max half-window 0.999992 at b=0.2882
+q=0.02: smallest K with half-window bound > 1 = 153
+  q=0.1 K=303: max half-window 0.999377 at b=0.1846
+  q=0.05 K=252: max half-window 1.000238 at b=0.2307
+  q=0.05 K=227: max half-window 0.999868 at b=0.2321
+  q=0.05 K=239: max half-window 1.000056 at b=0.2315
+  q=0.05 K=233: max half-window 0.999964 at b=0.2318
+  q=0.05 K=236: max half-window 1.000011 at b=0.2316
+  q=0.05 K=234: max half-window 0.999980 at b=0.2317
+  q=0.1 K=454: max half-window 1.000310 at b=0.1784
+  q=0.05 K=235: max half-window 0.999995 at b=0.2317
+q=0.05: smallest K with half-window bound > 1 = 236
+  q=0.1 K=378: max half-window 0.999940 at b=0.1826
+  q=0.1 K=416: max half-window 1.000142 at b=0.1793
+  q=0.1 K=397: max half-window 1.000045 at b=0.1798
+  q=0.1 K=387: max half-window 0.999990 at b=0.1801
+  q=0.1 K=392: max half-window 1.000018 at b=0.1799
+  q=0.1 K=389: max half-window 1.000001 at b=0.1800
+  q=0.1 K=388: max half-window 0.999996 at b=0.1800
+q=0.1: smallest K with half-window bound > 1 = 389

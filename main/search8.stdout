@@ -1,0 +1,250 @@
+=== search8 start 2026-11-28 00:52:47 procs=16 kmax=1000 qs=[0.05, 0.01, 0.001] m1s=[1, 2, 3, 4] budget=6.0h
+[q=0.01 m1=1] K=20   M=0.975450 at b=0.44547  (full grid)   [cum cpu 0.00 h, wall 0.0 min]
+[sanity] q=0.01 K=20 m1=1: M=0.975450 (n_gl 96: 0.975444) at b=0.44547; known 0.975447 at b=0.442779
+[q=0.05 m1=3] K=20   M=0.926222 at b=0.99990  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.05 m1=4] K=20   M=0.916377 at b=0.99990  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.01 m1=3] K=20   M=0.913328 at b=0.99990  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.01 m1=4] K=20   M=0.903744 at b=0.99990  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.001 m1=4] K=20   M=0.889232 at b=0.99990  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.05 m1=3] K=25   M=0.928532 at b=0.99990  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.05 m1=4] K=25   M=0.922410 at b=0.99990  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.05 m1=1] K=20   M=0.968637 at b=0.36094  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.05 m1=2] K=20   M=0.936343 at b=0.41626  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.01 m1=1] K=20   M=0.975450 at b=0.44547  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.01 m1=2] K=20   M=0.945431 at b=0.49969  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.001 m1=1] K=20   M=0.981262 at b=0.54311  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.001 m1=2] K=20   M=0.953388 at b=0.59393  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.001 m1=3] K=20   M=0.918720 at b=0.62191  (full grid)   [cum cpu 0.00 h, wall 0.1 min]
+[q=0.05 m1=4] K=30   M=0.925011 at b=0.99990  (full grid)   [cum cpu 0.00 h, wall 0.2 min]
+[q=0.01 m1=3] K=25   M=0.938418 at b=0.51838  (full grid)   [cum cpu 0.00 h, wall 0.2 min]
+[q=0.01 m1=4] K=25   M=0.909291 at b=0.54270  (full grid)   [cum cpu 0.00 h, wall 0.2 min]
+[q=0.001 m1=4] K=25   M=0.919127 at b=0.62747  (full grid)   [cum cpu 0.00 h, wall 0.2 min]
+[q=0.05 m1=1] K=25   M=0.977706 at b=0.34835  (full grid)   [cum cpu 0.00 h, wall 0.2 min]
+[q=0.05 m1=2] K=25   M=0.954710 at b=0.40119  (full grid)   [cum cpu 0.00 h, wall 0.3 min]
+[q=0.05 m1=3] K=30   M=0.946321 at b=0.42510  (full grid)   [cum cpu 0.01 h, wall 0.3 min]
+[q=0.01 m1=1] K=25   M=0.984556 at b=0.43350  (full grid)   [cum cpu 0.00 h, wall 0.3 min]
+[q=0.01 m1=2] K=25   M=0.964057 at b=0.48352  (full grid)   [cum cpu 0.00 h, wall 0.3 min]
+[q=0.001 m1=1] K=25   M=0.990401 at b=0.53274  (full grid)   [cum cpu 0.00 h, wall 0.3 min]
+[q=0.001 m1=2] K=25   M=0.972230 at b=0.57670  (full grid)   [cum cpu 0.00 h, wall 0.3 min]
+[q=0.001 m1=3] K=25   M=0.947730 at b=0.60599  (full grid)   [cum cpu 0.00 h, wall 0.3 min]
+[q=0.01 m1=3] K=30   M=0.957182 at b=0.50299  (full grid)   [cum cpu 0.01 h, wall 0.4 min]
+[q=0.05 m1=4] K=40   M=0.953973 at b=0.42284  (full grid)   [cum cpu 0.02 h, wall 0.4 min]
+[q=0.01 m1=4] K=30   M=0.934814 at b=0.52633  (full grid)   [cum cpu 0.01 h, wall 0.4 min]
+[q=0.001 m1=4] K=30   M=0.945100 at b=0.61280  (full grid)   [cum cpu 0.01 h, wall 0.4 min]
+[q=0.05 m1=1] K=30   M=0.983674 at b=0.33827  (full grid)   [cum cpu 0.01 h, wall 0.5 min]
+[q=0.05 m1=2] K=30   M=0.966777 at b=0.39419  (full grid)   [cum cpu 0.01 h, wall 0.5 min]
+[q=0.01 m1=1] K=30   M=0.990530 at b=0.42091  (full grid)   [cum cpu 0.01 h, wall 0.5 min]
+[q=0.01 m1=2] K=30   M=0.976286 at b=0.47093  (full grid)   [cum cpu 0.01 h, wall 0.5 min]
+[q=0.001 m1=1] K=30   M=0.996387 at b=0.52355  (full grid)   [cum cpu 0.01 h, wall 0.5 min]
+[q=0.05 m1=3] K=40   M=0.968969 at b=0.40344  (full grid)   [cum cpu 0.02 h, wall 0.5 min]
+[q=0.001 m1=2] K=30   M=0.984582 at b=0.56637  (full grid)   [cum cpu 0.01 h, wall 0.5 min]
+[q=0.001 m1=3] K=30   M=0.966770 at b=0.59401  (full grid)   [cum cpu 0.01 h, wall 0.5 min]
+[q=0.01 m1=3] K=40   M=0.980180 at b=0.48377  (full grid)   [cum cpu 0.02 h, wall 0.8 min]
+[q=0.01 m1=4] K=40   M=0.966130 at b=0.50352  (full grid)   [cum cpu 0.02 h, wall 0.8 min]
+[q=0.001 m1=4] K=40   M=0.976927 at b=0.58984  (full grid)   [cum cpu 0.02 h, wall 0.8 min]
+[q=0.05 m1=4] K=50   M=0.971984 at b=0.40988  (full grid)   [cum cpu 0.04 h, wall 0.9 min]
+[q=0.05 m1=1] K=40   M=0.991020 at b=0.32655  (full grid)   [cum cpu 0.02 h, wall 1.0 min]
+[q=0.05 m1=2] K=40   M=0.981609 at b=0.37316  (full grid)   [cum cpu 0.02 h, wall 1.1 min]
+[q=0.01 m1=1] K=40   M=0.997841 at b=0.40955  (full grid)   [cum cpu 0.02 h, wall 1.1 min]
+[q=0.01 m1=2] K=40   M=0.991258 at b=0.45689  (full grid)   [cum cpu 0.02 h, wall 1.1 min]
+[q=0.001 m1=1] K=40   M=1.003687 at b=0.50725  (full grid)   [cum cpu 0.02 h, wall 1.1 min]
+[q=0.001 m1=2] K=40   M=0.999668 at b=0.54848  (full grid)   [cum cpu 0.02 h, wall 1.1 min]
+[q=0.001 m1=3] K=40   M=0.990082 at b=0.57599  (full grid)   [cum cpu 0.02 h, wall 1.1 min]
+[q=0.05 m1=3] K=50   M=0.982230 at b=0.38877  (full grid)   [cum cpu 0.04 h, wall 1.1 min]
+[q=0.01 m1=3] K=50   M=0.993621 at b=0.47106  (full grid)   [cum cpu 0.03 h, wall 1.6 min]
+[q=0.01 m1=4] K=50   M=0.984458 at b=0.48912  (full grid)   [cum cpu 0.04 h, wall 1.6 min]
+[q=0.001 m1=4] K=50   M=0.995542 at b=0.57910  (full grid)   [cum cpu 0.03 h, wall 1.6 min]
+[q=0.05 m1=4] K=60   M=0.983738 at b=0.39774  (full grid)   [cum cpu 0.07 h, wall 1.7 min]
+[q=0.05 m1=1] K=50   M=0.995327 at b=0.31803  (full grid)   [cum cpu 0.03 h, wall 1.9 min]
+[q=0.05 m1=2] K=50   M=0.990290 at b=0.36646  (full grid)   [cum cpu 0.04 h, wall 1.9 min]
+[q=0.001 m1=1] K=35   M=1.000591 at b=0.51507   [cum cpu 0.02 h, wall 1.9 min]
+[q=0.01 m1=1] K=50   M=1.002099 at b=0.39990  (full grid)   [cum cpu 0.03 h, wall 2.0 min]
+[q=0.001 m1=2] K=50   M=1.008439 at b=0.54198  (full grid)   [cum cpu 0.03 h, wall 2.0 min]
+[q=0.001 m1=3] K=50   M=1.003670 at b=0.56509  (full grid)   [cum cpu 0.03 h, wall 2.0 min]
+[q=0.05 m1=3] K=60   M=0.990878 at b=0.38215  (full grid)   [cum cpu 0.07 h, wall 2.1 min]
+[q=0.01 m1=2] K=50   M=0.999985 at b=0.44642  (full grid)  (n_gl=96 near 1)   [cum cpu 0.04 h, wall 2.3 min]
+[q=0.01 m1=3] K=60   M=1.002362 at b=0.45970  (full grid)   [cum cpu 0.06 h, wall 2.5 min]
+[q=0.01 m1=4] K=60   M=0.996395 at b=0.47776  (full grid)   [cum cpu 0.07 h, wall 2.6 min]
+[q=0.001 m1=4] K=60   M=1.007646 at b=0.57008  (full grid)   [cum cpu 0.06 h, wall 2.7 min]
+[q=0.001 m1=1] K=32   M=0.998233 at b=0.51707   [cum cpu 0.02 h, wall 2.8 min]
+[q=0.05 m1=1] K=60   M=0.998135 at b=0.31337  (full grid)   [cum cpu 0.06 h, wall 2.8 min]
+[q=0.01 m1=1] K=45   M=1.000217 at b=0.40681   [cum cpu 0.04 h, wall 2.9 min]
+[q=0.05 m1=2] K=60   M=0.995957 at b=0.35621  (full grid)   [cum cpu 0.07 h, wall 2.9 min]
+[q=0.05 m1=4] K=80   M=0.998013 at b=0.38221   [cum cpu 0.11 h, wall 2.9 min]
+[q=0.001 m1=2] K=45   M=1.004577 at b=0.54432   [cum cpu 0.04 h, wall 2.9 min]
+[q=0.001 m1=3] K=45   M=0.997683 at b=0.56744   [cum cpu 0.04 h, wall 2.9 min]
+[q=0.01 m1=2] K=60   M=1.005660 at b=0.43725  (full grid)   [cum cpu 0.08 h, wall 3.6 min]
+[q=0.05 m1=3] K=80   M=1.001371 at b=0.36671   [cum cpu 0.12 h, wall 3.6 min]
+[q=0.01 m1=3] K=55   M=0.998418 at b=0.46513   [cum cpu 0.08 h, wall 3.7 min]
+[q=0.001 m1=4] K=55   M=1.002183 at b=0.57215   [cum cpu 0.08 h, wall 3.9 min]
+[q=0.01 m1=4] K=80   M=1.010854 at b=0.46400   [cum cpu 0.11 h, wall 3.9 min]
+[q=0.001 m1=1] K=33   M=0.999070 at b=0.51633   [cum cpu 0.02 h, wall 3.9 min]
+[q=0.01 m1=1] K=42   M=0.998865 at b=0.40842   [cum cpu 0.05 h, wall 3.9 min]
+[q=0.001 m1=2] K=42   M=1.001778 at b=0.54864   [cum cpu 0.04 h, wall 4.0 min]
+[q=0.05 m1=1] K=80   M=1.001544 at b=0.30300   [cum cpu 0.11 h, wall 4.0 min]
+[q=0.001 m1=3] K=47   M=1.000244 at b=0.56657   [cum cpu 0.05 h, wall 4.1 min]
+[q=0.05 m1=2] K=80   M=1.002811 at b=0.34383   [cum cpu 0.12 h, wall 4.2 min]
+[q=0.01 m1=2] K=55   M=1.003104 at b=0.43934   [cum cpu 0.09 h, wall 4.3 min]
+[q=0.05 m1=4] K=100  M=1.006257 at b=0.37306   [cum cpu 0.20 h, wall 4.3 min]
+[q=0.05 m1=3] K=70   M=0.996934 at b=0.37383   [cum cpu 0.15 h, wall 4.4 min]
+[q=0.001 m1=4] K=52   M=0.998355 at b=0.57818   [cum cpu 0.09 h, wall 4.6 min]
+[q=0.01 m1=1] K=43   M=0.999338 at b=0.40786   [cum cpu 0.05 h, wall 4.7 min]
+[q=0.001 m1=2] K=41   M=1.000753 at b=0.54844   [cum cpu 0.05 h, wall 4.8 min]
+[q=0.001 m1=1] K=34   M=0.999848 at b=0.51564  (n_gl=96 near 1)   [cum cpu 0.03 h, wall 4.8 min]
+[q=0.01 m1=4] K=70   M=1.004732 at b=0.47067   [cum cpu 0.14 h, wall 4.8 min]
+[q=0.001 m1=3] K=46   M=0.998994 at b=0.56694   [cum cpu 0.06 h, wall 4.9 min]
+[q=0.01 m1=3] K=57   M=1.000081 at b=0.46410  (n_gl=96 near 1)   [cum cpu 0.10 h, wall 4.9 min]
+[q=0.001 m1=2] K=41   M=1.000753 at b=0.54844  (full grid)   [cum cpu 0.05 h, wall 5.0 min]
+[q=0.01 m1=2] K=52   M=1.001312 at b=0.44054   [cum cpu 0.10 h, wall 5.2 min]
+[q=0.001 m1=2] K=40   M=0.999668 at b=0.54844  (full grid)   [cum cpu 0.06 h, wall 5.2 min]
+[q=0.001 m1=1] K=35   M=1.000591 at b=0.51511  (full grid)   [cum cpu 0.03 h, wall 5.2 min]
+[q=0.001 m1=3] K=47   M=1.000244 at b=0.56648  (full grid)   [cum cpu 0.07 h, wall 5.3 min]
+[q=0.05 m1=3] K=75   M=0.999310 at b=0.37174   [cum cpu 0.19 h, wall 5.4 min]
+[q=0.05 m1=1] K=70   M=1.000098 at b=0.30611  (n_gl=96 near 1)   [cum cpu 0.14 h, wall 5.5 min]
+[q=0.001 m1=1] K=34   M=0.999848 at b=0.51564  (full grid)  (n_gl=96 near 1)   [cum cpu 0.04 h, wall 5.5 min]
+[q=0.05 m1=2] K=70   M=0.999906 at b=0.34901  (n_gl=96 near 1)   [cum cpu 0.16 h, wall 5.5 min]
+[q=0.001 m1=4] K=53   M=0.999675 at b=0.57778   [cum cpu 0.10 h, wall 5.6 min]
+[q=0.05 m1=4] K=90   M=1.002637 at b=0.37891   [cum cpu 0.28 h, wall 5.6 min]
+[q=0.01 m1=1] K=44   M=0.999788 at b=0.40739   [cum cpu 0.06 h, wall 5.7 min]
+[q=0.01 m1=4] K=65   M=1.000907 at b=0.47300   [cum cpu 0.17 h, wall 5.8 min]
+[q=0.001 m1=3] K=46   M=0.998994 at b=0.56698  (full grid)   [cum cpu 0.08 h, wall 5.9 min]
+[q=0.01 m1=3] K=56   M=0.999267 at b=0.46476   [cum cpu 0.12 h, wall 6.0 min]
+[q=0.01 m1=1] K=45   M=1.000217 at b=0.40685  (full grid)   [cum cpu 0.07 h, wall 6.1 min]
+[q=0.001 m1=1] check K=35 b=0.515109: n_gl12=1.00053955 n_gl24=1.00059094 n_gl48=1.00058600 n_gl96=1.00058474  (>1: [True, True, True, True])
+[q=0.01 m1=2] K=51   M=1.000663 at b=0.44103   [cum cpu 0.11 h, wall 6.2 min]
+[q=0.001 m1=2] K=39   M=0.998521 at b=0.54881   [cum cpu 0.06 h, wall 6.2 min]
+[q=0.01 m1=1] K=44   M=0.999788 at b=0.40739  (full grid)   [cum cpu 0.08 h, wall 6.3 min]
+[q=0.01 m1=2] K=51   M=1.000663 at b=0.44103  (full grid)   [cum cpu 0.12 h, wall 6.3 min]
+[q=0.05 m1=1] K=65   M=0.999194 at b=0.30754   [cum cpu 0.17 h, wall 6.4 min]
+[q=0.001 m1=4] K=54   M=1.000958 at b=0.57249   [cum cpu 0.12 h, wall 6.4 min]
+[q=0.001 m1=1] check K=34 b=0.515641: n_gl12=0.99980006 n_gl24=0.99985473 n_gl48=0.99984976 n_gl96=0.99984848  (>1: [False, False, False, False])
+[q=0.001 m1=1] DONE: threshold K* = 35; cum cpu 0.04 h
+[q=0.05 m1=2] K=75   M=1.001463 at b=0.34531   [cum cpu 0.19 h, wall 6.5 min]
+[q=0.01 m1=3] K=57   M=1.000081 at b=0.46425  (full grid)  (n_gl=96 near 1)   [cum cpu 0.14 h, wall 6.5 min]
+[q=0.01 m1=4] K=62   M=0.998294 at b=0.47685   [cum cpu 0.19 h, wall 6.6 min]
+[q=0.05 m1=4] K=85   M=1.000475 at b=0.38045   [cum cpu 0.32 h, wall 6.6 min]
+[q=0.001 m1=3] K=44   M=0.996308 at b=0.56801   [cum cpu 0.09 h, wall 6.6 min]
+[q=0.05 m1=3] K=77   M=1.000169 at b=0.36987  (n_gl=96 near 1)   [cum cpu 0.24 h, wall 6.8 min]
+[q=0.001 m1=4] K=54   M=1.000958 at b=0.57252  (full grid)   [cum cpu 0.13 h, wall 6.9 min]
+[q=0.001 m1=2] K=38   M=0.997308 at b=0.54942   [cum cpu 0.07 h, wall 6.9 min]
+[q=0.01 m1=2] K=50   M=0.999985 at b=0.44653  (full grid)  (n_gl=96 near 1)   [cum cpu 0.13 h, wall 7.0 min]
+[q=0.01 m1=3] K=56   M=0.999268 at b=0.46472  (full grid)   [cum cpu 0.15 h, wall 7.0 min]
+[q=0.01 m1=1] K=35   M=0.994732 at b=0.41708   [cum cpu 0.08 h, wall 7.1 min]
+[q=0.05 m1=1] K=67   M=0.999574 at b=0.30690   [cum cpu 0.19 h, wall 7.3 min]
+[q=0.05 m1=2] K=72   M=1.000555 at b=0.34827   [cum cpu 0.22 h, wall 7.3 min]
+[q=0.001 m1=3] K=42   M=0.993344 at b=0.56912   [cum cpu 0.09 h, wall 7.5 min]
+[q=0.01 m1=4] K=63   M=0.999194 at b=0.47638   [cum cpu 0.21 h, wall 7.5 min]
+[q=0.001 m1=4] K=53   M=0.999682 at b=0.57296  (full grid)   [cum cpu 0.15 h, wall 7.5 min]
+[q=0.001 m1=2] K=36   M=0.994696 at b=0.55621   [cum cpu 0.07 h, wall 7.7 min]
+[q=0.01 m1=1] check K=45 b=0.406854: n_gl12=1.00022812 n_gl24=1.00021719 n_gl48=1.00021360 n_gl96=1.00021516  (>1: [True, True, True, True])
+[q=0.05 m1=4] K=82   M=0.999037 at b=0.38144   [cum cpu 0.38 h, wall 7.7 min]
+[q=0.01 m1=2] K=49   M=0.999288 at b=0.44705   [cum cpu 0.14 h, wall 7.8 min]
+[q=0.01 m1=3] K=54   M=0.997535 at b=0.46558   [cum cpu 0.17 h, wall 7.9 min]
+[q=0.05 m1=3] K=76   M=0.999745 at b=0.37137   [cum cpu 0.29 h, wall 7.9 min]
+[q=0.05 m1=1] K=68   M=0.999755 at b=0.30653   [cum cpu 0.22 h, wall 8.3 min]
+[q=0.001 m1=3] K=37   M=0.984475 at b=0.57789   [cum cpu 0.10 h, wall 8.3 min]
+[q=0.01 m1=1] check K=44 b=0.407391: n_gl12=0.99979905 n_gl24=0.99978844 n_gl48=0.99978498 n_gl96=0.99978577  (>1: [False, False, False, False])
+[q=0.01 m1=1] DONE: threshold K* = 45; cum cpu 0.08 h
+[q=0.05 m1=2] K=71   M=1.000235 at b=0.34852   [cum cpu 0.26 h, wall 8.4 min]
+[q=0.001 m1=4] K=51   M=0.996978 at b=0.57861   [cum cpu 0.16 h, wall 8.4 min]
+[q=0.001 m1=2] K=31   M=0.986553 at b=0.56572   [cum cpu 0.07 h, wall 8.4 min]
+[q=0.05 m1=2] K=71   M=1.000235 at b=0.34852  (full grid)   [cum cpu 0.28 h, wall 8.6 min]
+[q=0.01 m1=2] K=48   M=0.998555 at b=0.44754   [cum cpu 0.15 h, wall 8.6 min]
+[q=0.01 m1=3] K=52   M=0.995656 at b=0.46661   [cum cpu 0.18 h, wall 8.6 min]
+[q=0.01 m1=4] K=64   M=1.000062 at b=0.47364  (n_gl=96 near 1)   [cum cpu 0.24 h, wall 8.7 min]
+[q=0.05 m1=4] K=83   M=0.999529 at b=0.38116   [cum cpu 0.43 h, wall 8.7 min]
+[q=0.05 m1=3] K=77   M=1.000168 at b=0.36998  (full grid)  (n_gl=96 near 1)   [cum cpu 0.33 h, wall 8.8 min]
+[q=0.001 m1=3] K=27   M=0.956220 at b=0.60176   [cum cpu 0.10 h, wall 8.8 min]
+[q=0.001 m1=2] K=21   M=0.957900 at b=0.58702   [cum cpu 0.07 h, wall 9.2 min]
+[q=0.001 m1=4] K=49   M=0.994042 at b=0.58040   [cum cpu 0.17 h, wall 9.2 min]
+[q=0.05 m1=3] K=76   M=0.999745 at b=0.37143  (full grid)   [cum cpu 0.37 h, wall 9.3 min]
+[q=0.01 m1=4] K=64   M=1.000062 at b=0.47356  (full grid)  (n_gl=96 near 1)   [cum cpu 0.26 h, wall 9.3 min]
+[q=0.01 m1=2] K=46   M=0.996984 at b=0.44865   [cum cpu 0.16 h, wall 9.3 min]
+[q=0.01 m1=3] K=47   M=0.990223 at b=0.47340   [cum cpu 0.19 h, wall 9.3 min]
+[q=0.001 m1=3] check K=47 b=0.566480: n_gl12=1.00016531 n_gl24=1.00024433 n_gl48=1.00023105 n_gl96=1.00022871  (>1: [True, True, True, True])
+[q=0.05 m1=2] K=70   M=0.999906 at b=0.34898  (full grid)  (n_gl=96 near 1)   [cum cpu 0.32 h, wall 9.4 min]
+[q=0.05 m1=1] K=69   M=0.999928 at b=0.30631  (n_gl=96 near 1)   [cum cpu 0.25 h, wall 9.4 min]
+[q=0.01 m1=4] K=63   M=0.999194 at b=0.47638  (full grid)   [cum cpu 0.28 h, wall 9.5 min]
+[q=0.001 m1=2] check K=41 b=0.548436: n_gl12=1.00074151 n_gl24=1.00075325 n_gl48=1.00074250 n_gl96=1.00074435  (>1: [True, True, True, True])
+[q=0.001 m1=4] K=44   M=0.985447 at b=0.58755   [cum cpu 0.17 h, wall 9.7 min]
+[q=0.01 m1=2] K=41   M=0.992333 at b=0.45631   [cum cpu 0.16 h, wall 9.8 min]
+[q=0.001 m1=3] check K=46 b=0.566983: n_gl12=0.99891746 n_gl24=0.99899403 n_gl48=0.99898075 n_gl96=0.99897834  (>1: [False, False, False, False])
+[q=0.001 m1=3] DONE: threshold K* = 47; cum cpu 0.10 h
+[q=0.001 m1=2] check K=40 b=0.548436: n_gl12=0.99965490 n_gl24=0.99966797 n_gl48=0.99965753 n_gl96=0.99965685  (>1: [False, False, False, False])
+[q=0.001 m1=2] DONE: threshold K* = 41; cum cpu 0.07 h
+[q=0.01 m1=3] K=37   M=0.974644 at b=0.48863   [cum cpu 0.19 h, wall 9.9 min]
+[q=0.05 m1=3] K=74   M=0.998863 at b=0.37212   [cum cpu 0.40 h, wall 9.9 min]
+[q=0.05 m1=2] K=69   M=0.999564 at b=0.34930   [cum cpu 0.34 h, wall 10.0 min]
+[q=0.05 m1=1] K=70   M=1.000098 at b=0.30594  (full grid)  (n_gl=96 near 1)   [cum cpu 0.28 h, wall 10.0 min]
+[q=0.05 m1=4] K=84   M=1.000004 at b=0.38081  (n_gl=96 near 1)   [cum cpu 0.49 h, wall 10.0 min]
+[q=0.01 m1=4] K=61   M=0.997361 at b=0.47742   [cum cpu 0.30 h, wall 10.0 min]
+[q=0.01 m1=3] check K=57 b=0.464247: n_gl12=1.00007100 n_gl24=1.00008447 n_gl48=1.00008076 n_gl96=1.00008115  (>1: [True, True, True, True])
+[q=0.001 m1=4] K=34   M=0.960176 at b=0.60171   [cum cpu 0.18 h, wall 10.0 min]
+[q=0.05 m1=1] K=69   M=0.999928 at b=0.30631  (full grid)  (n_gl=96 near 1)   [cum cpu 0.30 h, wall 10.2 min]
+[q=0.01 m1=2] K=31   M=0.978242 at b=0.47009   [cum cpu 0.16 h, wall 10.4 min]
+[q=0.05 m1=1] check K=70 b=0.305941: n_gl12=1.00007970 n_gl24=1.00009955 n_gl48=1.00009631 n_gl96=1.00009773  (>1: [True, True, True, True])
+[q=0.05 m1=3] K=72   M=0.997928 at b=0.37293   [cum cpu 0.43 h, wall 10.5 min]
+[q=0.01 m1=2] check K=51 b=0.441031: n_gl12=1.00065848 n_gl24=1.00066346 n_gl48=1.00065859 n_gl96=1.00065734  (>1: [True, True, True, True])
+[q=0.001 m1=4] check K=54 b=0.572523: n_gl12=1.00095375 n_gl24=1.00095772 n_gl48=1.00094472 n_gl96=1.00094548  (>1: [True, True, True, True])
+[q=0.01 m1=4] K=59   M=0.995393 at b=0.47822   [cum cpu 0.31 h, wall 10.5 min]
+[q=0.01 m1=3] check K=56 b=0.464719: n_gl12=0.99925622 n_gl24=0.99926751 n_gl48=0.99926409 n_gl96=0.99926364  (>1: [False, False, False, False])
+[q=0.01 m1=3] DONE: threshold K* = 57; cum cpu 0.20 h
+[q=0.05 m1=2] K=68   M=0.999213 at b=0.34967   [cum cpu 0.37 h, wall 10.5 min]
+[q=0.05 m1=1] check K=69 b=0.306308: n_gl12=0.99991216 n_gl24=0.99992986 n_gl48=0.99992655 n_gl96=0.99992845  (>1: [False, False, False, False])
+[q=0.05 m1=1] DONE: threshold K* = 70; cum cpu 0.31 h
+[q=0.01 m1=2] check K=50 b=0.446526: n_gl12=0.99996647 n_gl24=0.99998970 n_gl48=0.99998376 n_gl96=0.99998482  (>1: [False, False, False, False])
+[q=0.01 m1=2] DONE: threshold K* = 51; cum cpu 0.17 h
+[q=0.05 m1=4] K=84   M=1.000004 at b=0.38081  (full grid)  (n_gl=96 near 1)   [cum cpu 0.54 h, wall 10.6 min]
+[q=0.001 m1=4] check K=53 b=0.572964: n_gl12=0.99968028 n_gl24=0.99968170 n_gl48=0.99966896 n_gl96=0.99966980  (>1: [False, False, False, False])
+[q=0.001 m1=4] DONE: threshold K* = 54; cum cpu 0.18 h
+[q=0.05 m1=4] K=83   M=0.999529 at b=0.38116  (full grid)   [cum cpu 0.58 h, wall 10.9 min]
+[q=0.01 m1=4] K=54   M=0.989795 at b=0.48380   [cum cpu 0.33 h, wall 10.9 min]
+[q=0.05 m1=3] K=67   M=0.995321 at b=0.37496   [cum cpu 0.46 h, wall 10.9 min]
+[q=0.05 m1=2] K=66   M=0.998476 at b=0.35374   [cum cpu 0.39 h, wall 11.0 min]
+[q=0.01 m1=4] K=44   M=0.974513 at b=0.49656   [cum cpu 0.33 h, wall 11.1 min]
+[q=0.05 m1=3] K=57   M=0.988624 at b=0.38369   [cum cpu 0.47 h, wall 11.2 min]
+[q=0.01 m1=4] check K=64 b=0.473560: n_gl12=1.00005700 n_gl24=1.00006373 n_gl48=1.00006222 n_gl96=1.00006227  (>1: [True, True, True, True])
+[q=0.05 m1=2] K=61   M=0.996414 at b=0.35584   [cum cpu 0.41 h, wall 11.2 min]
+[q=0.05 m1=4] K=81   M=0.998532 at b=0.38185   [cum cpu 0.62 h, wall 11.3 min]
+[q=0.05 m1=3] check K=77 b=0.369977: n_gl12=1.00017298 n_gl24=1.00016688 n_gl48=1.00017007 n_gl96=1.00016846  (>1: [True, True, True, True])
+[q=0.05 m1=2] K=51   M=0.990963 at b=0.36263   [cum cpu 0.42 h, wall 11.4 min]
+[q=0.01 m1=4] check K=63 b=0.476378: n_gl12=0.99919622 n_gl24=0.99919389 n_gl48=0.99919205 n_gl96=0.99919188  (>1: [False, False, False, False])
+[q=0.01 m1=4] DONE: threshold K* = 64; cum cpu 0.34 h
+[q=0.05 m1=4] K=79   M=0.997480 at b=0.38256   [cum cpu 0.66 h, wall 11.5 min]
+[q=0.05 m1=2] check K=71 b=0.348518: n_gl12=1.00025346 n_gl24=1.00023497 n_gl48=1.00023317 n_gl96=1.00023564  (>1: [True, True, True, True])
+[q=0.05 m1=3] check K=76 b=0.371427: n_gl12=0.99974067 n_gl24=0.99974476 n_gl48=0.99974202 n_gl96=0.99974287  (>1: [False, False, False, False])
+[q=0.05 m1=3] DONE: threshold K* = 77; cum cpu 0.48 h
+[q=0.05 m1=2] check K=70 b=0.348985: n_gl12=0.99992380 n_gl24=0.99990480 n_gl48=0.99990368 n_gl96=0.99990568  (>1: [False, False, False, False])
+[q=0.05 m1=2] DONE: threshold K* = 71; cum cpu 0.42 h
+[q=0.05 m1=4] K=74   M=0.994596 at b=0.38848   [cum cpu 0.68 h, wall 11.7 min]
+[q=0.05 m1=4] K=64   M=0.987358 at b=0.39577   [cum cpu 0.70 h, wall 11.8 min]
+[q=0.05 m1=4] check K=84 b=0.380811: n_gl12=1.00001154 n_gl24=1.00000802 n_gl48=1.00000316 n_gl96=1.00000354  (>1: [True, True, True, True])
+[q=0.05 m1=4] check K=83 b=0.381165: n_gl12=0.99953290 n_gl24=0.99952910 n_gl48=0.99952419 n_gl96=0.99952501  (>1: [False, False, False, False])
+[q=0.05 m1=4] DONE: threshold K* = 84; cum cpu 0.70 h
+
+=== SUMMARY: window threshold K* (smallest K found with M(K) > 1)
+  q=0.05   m1=1  threshold K* = 70   cpu 0.3 h
+     M(K): 20:0.96864  25:0.97771  30:0.98367  40:0.99102  50:0.99533  60:0.99814  65:0.99919  67:0.99957  68:0.99975  69:0.99993  70:1.00010  80:1.00154
+  q=0.05   m1=2  threshold K* = 71   cpu 0.4 h
+     M(K): 20:0.93634  25:0.95471  30:0.96678  40:0.98161  50:0.99029  51:0.99096  60:0.99596  61:0.99641  66:0.99848  68:0.99921  69:0.99956  70:0.99991  71:1.00023  72:1.00056  75:1.00146  80:1.00281
+  q=0.05   m1=3  threshold K* = 77   cpu 0.5 h
+     M(K): 20:0.92622  25:0.92853  30:0.94632  40:0.96897  50:0.98223  57:0.98862  60:0.99088  67:0.99532  70:0.99693  72:0.99793  74:0.99886  75:0.99931  76:0.99974  77:1.00017  80:1.00137
+  q=0.05   m1=4  threshold K* = 84   cpu 0.7 h
+     M(K): 20:0.91638  25:0.92241  30:0.92501  40:0.95397  50:0.97198  60:0.98374  64:0.98736  74:0.99460  79:0.99748  80:0.99801  81:0.99853  82:0.99904  83:0.99953  84:1.00000  85:1.00047  90:1.00264  100:1.00626
+  q=0.01   m1=1  threshold K* = 45   cpu 0.1 h
+     M(K): 20:0.97545  25:0.98456  30:0.99053  35:0.99473  40:0.99784  42:0.99886  43:0.99934  44:0.99979  45:1.00022  50:1.00210
+  q=0.01   m1=2  threshold K* = 51   cpu 0.2 h
+     M(K): 20:0.94543  25:0.96406  30:0.97629  31:0.97824  40:0.99126  41:0.99233  46:0.99698  48:0.99855  49:0.99929  50:0.99998  51:1.00066  52:1.00131  55:1.00310  60:1.00566
+  q=0.01   m1=3  threshold K* = 57   cpu 0.2 h
+     M(K): 20:0.91333  25:0.93842  30:0.95718  37:0.97464  40:0.98018  47:0.99022  50:0.99362  52:0.99566  54:0.99753  55:0.99842  56:0.99927  57:1.00008  60:1.00236
+  q=0.01   m1=4  threshold K* = 64   cpu 0.3 h
+     M(K): 20:0.90374  25:0.90929  30:0.93481  40:0.96613  44:0.97451  50:0.98446  54:0.98980  59:0.99539  60:0.99639  61:0.99736  62:0.99829  63:0.99919  64:1.00006  65:1.00091  70:1.00473  80:1.01085
+  q=0.001  m1=1  threshold K* = 35   cpu 0.0 h
+     M(K): 20:0.98126  25:0.99040  30:0.99639  32:0.99823  33:0.99907  34:0.99985  35:1.00059  40:1.00369
+  q=0.001  m1=2  threshold K* = 41   cpu 0.1 h
+     M(K): 20:0.95339  21:0.95790  25:0.97223  30:0.98458  31:0.98655  36:0.99470  38:0.99731  39:0.99852  40:0.99967  41:1.00075  42:1.00178  45:1.00458  50:1.00844
+  q=0.001  m1=3  threshold K* = 47   cpu 0.1 h
+     M(K): 20:0.91872  25:0.94773  27:0.95622  30:0.96677  37:0.98448  40:0.99008  42:0.99334  44:0.99631  45:0.99768  46:0.99899  47:1.00024  50:1.00367
+  q=0.001  m1=4  threshold K* = 54   cpu 0.2 h
+     M(K): 20:0.88923  25:0.91913  30:0.94510  34:0.96018  40:0.97693  44:0.98545  49:0.99404  50:0.99554  51:0.99698  52:0.99835  53:0.99968  54:1.00096  55:1.00218  60:1.00765
+=== finished in 0.20 h

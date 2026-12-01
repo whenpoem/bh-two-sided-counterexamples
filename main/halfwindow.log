@@ -1,0 +1,6 @@
+K=38: half-window bound sup = 0.997031 (side+ exact 0.486201, side- window 0.510830) at sigma=5.2714
+K=42: half-window bound sup = 0.999441 (side+ exact 0.487470, side- window 0.511971) at sigma=5.3162
+K=40: half-window bound sup = 0.998298 (side+ exact 0.486866, side- window 0.511432) at sigma=5.2938
+K=43: half-window bound sup = 0.999972 (side+ exact 0.487751, side- window 0.512221) at sigma=5.3269
+K=46: half-window bound sup = 1.001422 (side+ exact 0.488511, side- window 0.512910) at sigma=5.3520
+K=44: half-window bound sup = 1.000478 (side+ exact 0.488014, side- window 0.512464) at sigma=5.3341

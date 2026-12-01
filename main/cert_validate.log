@@ -1,0 +1,5 @@
+Phi via math.erfc: max relative error over 300000 points in [-38, 8]: 1.122e-08
+phi via math.exp: max relative error: 2.408e-10
+K=100 q=0.001: max |c_k(double) - c_k(exact)| = 8.032e-16
+K=150 q=0.01: max |c_k(double) - c_k(exact)| = 6.731e-16
+K=400 q=0.05: max |c_k(double) - c_k(exact)| = 1.066e-15

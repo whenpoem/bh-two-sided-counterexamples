@@ -1,0 +1,5 @@
+K=20 m1=2: limit window bound sup = 0.978599 (n_gl 8: 0.978599) at sigma = 4.4162
+K=20 m1=3: limit window bound sup = 0.946753 (n_gl 8: 0.946753) at sigma = 4.2257
+K=20 m1=4: limit window bound sup = 0.908412 (n_gl 8: 0.908414) at sigma = 4.0723
+K=20 m1=6: limit window bound sup = 0.819600 (n_gl 8: 0.819600) at sigma = 3.8373
+K=20 m1=10: limit window bound sup = 0.614301 (n_gl 8: 0.614302) at sigma = 3.3658

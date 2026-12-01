@@ -1,0 +1,44 @@
+=== search7 start 2026-11-28 00:27:22  q=0.001  K=[86]  procs=14  maxfev=60  quick=True
+[sanity] K=86 beta=1 mu=6.212167 b0=0.439527: 1.0000449490   (known 1.0000449490, diff -3.51e-11)
+[sanity] K=85 beta=1 mu=6.21009  b0=0.43989 : 0.9999233574   (known 0.9999233574 at slightly different point)
+
+################ K = 86   c_1 = 4.3845
+[grid] 36 points in 4s.  top 10:
+   mu=6.00 b0=0.45 beta=1.0    value=0.99941640
+   mu=6.00 b0=0.45 beta=0.99   value=0.99933247
+   mu=7.00 b0=0.45 beta=1.0    value=0.99579691
+   mu=7.00 b0=0.45 beta=0.99   value=0.99549476
+   mu=6.00 b0=0.20 beta=1.0    value=0.99218726
+   mu=6.00 b0=0.20 beta=0.99   value=0.99211219
+   mu=6.00 b0=0.45 beta=0.5    value=0.99042054
+   mu=6.00 b0=0.20 beta=0.5    value=0.98930519
+   mu=7.00 b0=0.20 beta=1.0    value=0.98929459
+   mu=7.00 b0=0.20 beta=0.99   value=0.98926921
+[grid] best point per beta level:
+   beta=0.0    mu=7.00 b0=0.20 value=0.98833760
+   beta=0.5    mu=6.00 b0=0.45 value=0.99042054
+   beta=0.99   mu=6.00 b0=0.45 value=0.99933247
+   beta=1.0    mu=6.00 b0=0.45 value=0.99941640
+[nelder-mead over (mu,b0,beta)]  6 starts
+   grid beta=1.0                    value=1.0000449473 mu=6.212620 b0=0.439602 beta=0.999999999 (w=8.828) nfev=60
+   known mu,b0; beta=0.99999        value=1.0000449462 mu=6.211684 b0=0.439536 beta=0.999999802 (w=6.703) nfev=60
+   known mu,b0; beta=0.999          value=1.0000449318 mu=6.211943 b0=0.439408 beta=0.999999415 (w=6.233) nfev=60
+   grid beta=0.5                    value=1.0000319076 mu=6.223270 b0=0.444641 beta=0.999758679 (w=3.617) nfev=60
+   grid beta=0.99                   value=1.0000199069 mu=6.234348 b0=0.439938 beta=0.998822927 (w=2.929) nfev=60
+   grid beta=0.0                    value=1.0000036826 mu=6.238573 b0=0.442915 beta=0.997964157 (w=2.691) nfev=60
+[profile over fixed beta: max over (mu,b0)]
+   profile beta=1.0                 value=1.0000449490 mu=6.212147 b0=0.439524 nfev=60
+   profile beta=0.99                value=0.9998717729 mu=6.187199 b0=0.438361 nfev=60
+   profile beta=0.0                 value=0.9883720930 mu=8.518745 b0=0.000001 nfev=41
+   boundary beta=1 start0           value=1.0000449490 mu=6.212147 b0=0.439524 nfev=60
+   boundary beta=1 start1           value=1.0000449486 mu=6.211925 b0=0.439517 nfev=60
+   boundary beta=1 start2           value=1.0000449470 mu=6.211760 b0=0.439444 nfev=60
+   boundary beta=1 known start      value=1.0000449490 mu=6.212200 b0=0.439529 nfev=60
+[global best, optimiser accuracy n_gl=12 L=12.0] value=1.0000449490 mu=6.212147 b0=0.439524 beta=1.000000000  from profile beta=1.0
+[re-evaluation of best points]
+   global best            mu=6.212147 b0=0.439524 beta=1.000000000: [12,12]=1.0000449490  [24,12]=1.0000449490  [48,12]=1.0000449490  [24,14]=1.0000449490  [48,14]=1.0000449490
+   profile beta=1.0       mu=6.212147 b0=0.439524 beta=1.000000000: [12,12]=1.0000449490  [24,12]=1.0000449490  [48,12]=1.0000449490  [24,14]=1.0000449490  [48,14]=1.0000449490
+   profile beta=0.99      mu=6.187199 b0=0.438361 beta=0.990000000: [12,12]=0.9998717729  [24,12]=0.9998717726  [48,12]=0.9998717726  [24,14]=0.9998717726  [48,14]=0.9998717726
+   profile beta=0.0       mu=8.518745 b0=0.000001 beta=0.000000000: [12,12]=0.9883720930  [24,12]=0.9883720930  [48,12]=0.9883720930  [24,14]=0.9883720930  [48,14]=0.9883720930
+[K=86 done in 1.9 min]
+=== finished in 1.9 min

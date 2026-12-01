@@ -1,0 +1,6 @@
+K=100 q=0.001 b=0.435368701424218: max relative error of band masses = 3.996e-13
+K=150 q=0.01 b=0.324: max relative error of band masses = 3.584e-13
+K=400 q=0.05 b=0.222191: max relative error of band masses = 5.265e-13
+K=86 q=0.001 b=0.4395269891805166: max relative error of band masses = 2.952e-13
+K=124 q=0.01 b=0.328745: max relative error of band masses = 2.918e-13
+K=237 q=0.05 b=0.231594: max relative error of band masses = 2.836e-13

@@ -1,0 +1,10 @@
+K4_m3_r1_q0.01: max FDR/q = 0.790323 at q=0.0100 (search rule 0.790323, 4x 0.7903233689769362) nev=100670 9s maxseen=0.790323
+K4_m3_r1_q0.05: max FDR/q = 0.791876 at q=0.0500 (search rule 0.791876, 4x 0.7918755736113609) nev=98622 9s maxseen=0.791876
+K4_m3_r1_q0.1: max FDR/q = 0.791657 at q=0.1000 (search rule 0.791657, 4x 0.7916573896030168) nev=95004 9s maxseen=0.791657
+K4_m3_r1_q0.2: max FDR/q = 0.789763 at q=0.2000 (search rule 0.789763, 4x 0.7897629449760525) nev=91351 8s maxseen=0.789763
+K4_m3_r1_qfree: max FDR/q = 0.791915 at q=0.0621 (search rule 0.791915, 4x 0.7919154150637108) nev=137587 11s maxseen=0.791915
+K4_m3_r2_q0.01: max FDR/q = 0.790323 at q=0.0100 (search rule 0.790323, 4x None) nev=85820 519s maxseen=0.790323
+K4_m3_r2_q0.05: max FDR/q = 0.791876 at q=0.0500 (search rule 0.791876, 4x None) nev=84079 523s maxseen=0.791876
+K4_m3_r2_q0.1: max FDR/q = 0.791657 at q=0.1000 (search rule 0.791657, 4x None) nev=90320 480s maxseen=0.791657
+K4_m3_r2_q0.2: max FDR/q = 0.789763 at q=0.2000 (search rule 0.789763, 4x None) nev=91820 497s maxseen=0.789763
+K4_m3_r2_qfree: max FDR/q = 0.791915 at q=0.0621 (search rule 0.791915, 4x None) nev=91820 524s maxseen=0.791915

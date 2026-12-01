@@ -1,0 +1,32 @@
+{"K": 100, "m1": 2, "ratio": 1.0031887405666715, "lq": -3.971461854835084, "mu": 7.310522019665308, "b0": 0.5391889564524895, "b1": 0.999999995017547, "secs": 91}
+{"K": 100, "m1": 3, "ratio": 1.0009158316782807, "lq": -5.333375862143242, "mu": 8.293732278291902, "b0": 0.5642348804819606, "b1": 0.9941426963568305, "secs": 183}
+{"K": 150, "m1": 3, "ratio": 1.0083662557846182, "lq": -3.741500430182244, "mu": 7.041018929608086, "b0": 0.5122780853856459, "b1": 0.9999930633660445, "secs": 444}
+{"K": 150, "m1": 2, "ratio": 1.0112771214148955, "lq": -5.169622401631713, "mu": 8.50659050891435, "b0": 0.598528309452911, "b1": 0.9999221462930343, "secs": 587}
+{"K": 150, "m1": 2, "ratio": 1.020066866886427, "lq": -11.845537692979065, "mu": 13.724198858337825, "b0": 0.7905881838693716, "b1": -0.9983080259059189, "secs": 638}
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "D:\miniconda\envs\pv\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda\envs\pv\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] 拒绝访问。
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "D:\miniconda\envs\pv\Lib\multiprocessing\spawn.py", line 108, in spawn_main
+    source_process = _winapi.OpenProcess(
+                     ^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 87] 参数错误。
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "D:\miniconda\envs\pv\Lib\multiprocessing\spawn.py", line 108, in spawn_main
+    source_process = _winapi.OpenProcess(
+                     ^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 87] 参数错误。
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "D:\miniconda\envs\pv\Lib\multiprocessing\spawn.py", line 108, in spawn_main
+    source_process = _winapi.OpenProcess(
+                     ^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 87] 参数错误。

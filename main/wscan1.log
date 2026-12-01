@@ -1,0 +1,16 @@
+K=12 m1=1: window bound max 0.96567 at q=1e-38.9 b=0.9459
+K=14 m1=1: window bound max 0.97741 at q=1e-39.3 b=0.9454
+K=16 m1=1: window bound max 0.98604 at q=1e-37.9 b=0.9405
+K=20 m1=1: window bound max 0.99783 at q=1e-32.9 b=0.9295
+K=18 m1=1: window bound max 0.99245 at q=1e-32.8 b=0.9298
+K=22 m1=1: window bound max 1.00198 at q=1e-31.3 b=0.9236
+K=16 m1=2: window bound max 0.95194 at q=1e-61.4 b=0.9680
+K=24 m1=1: window bound max 1.00575 at q=1e-32.8 b=0.9287
+K=26 m1=1: window bound max 1.00972 at q=1e-56.0 b=0.9551
+K=28 m1=1: window bound max 1.01232 at q=1e-56.8 b=0.9551
+K=24 m1=2: window bound max 0.99290 at q=1e-39.2 b=0.9446
+K=30 m1=2: window bound max 1.00934 at q=1e-40.3 b=0.9434
+K=20 m1=2: window bound max 0.97632 at q=1e-39.5 b=0.9488
+K=30 m1=1: window bound max 1.01456 at q=1e-57.5 b=0.9551
+K=34 m1=1: window bound max 1.01822 at q=1e-58.5 b=0.9550
+K=40 m1=1: window bound max 1.02225 at q=1e-58.4 b=0.9534

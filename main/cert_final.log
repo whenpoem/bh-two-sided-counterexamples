@@ -1,0 +1,3 @@
+K=100 q=0.001 mu=6.24122827558536 b=0.435368701424218 delta=1e-05 Ymax=7.0 mode=lower: cells=1400051  FDR lower bound = 1.001450439495e-03  FDR/q = 1.0014504395  (19s)
+K=150 q=0.01 mu=5.1961 b=0.324 delta=1e-05 Ymax=7.0 mode=lower: cells=1400073  FDR lower bound = 1.001205587258e-02  FDR/q = 1.0012055873  (66s)
+K=400 q=0.05 mu=4.775866 b=0.222191 delta=2e-05 Ymax=6.5 mode=lower: cells=650203  FDR lower bound = 5.006083564055e-02  FDR/q = 1.0012167128  (602s)

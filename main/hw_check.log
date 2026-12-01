@@ -1,0 +1,9 @@
+accuracy q=0.001 K=85 b=0.439: n_gl 24 0.9999257  48 0.9999247  96 0.9999248
+accuracy q=0.01 K=123 b=0.326: n_gl 24 0.9999833  48 0.9999835  96 0.9999836
+accuracy q=0.02 K=152 b=0.2882: n_gl 24 0.9999921  48 0.9999924  96 0.9999924
+accuracy q=0.05 K=235 b=0.2317: n_gl 24 0.9999954  48 0.9999945  96 0.9999944
+accuracy q=0.1 K=388 b=0.18: n_gl 24 0.9999958  48 0.9999965  96 0.9999964
+same-side m1=2 q=0.05 K=236: half-window max 1.000555 at b=0.2699
+same-side m1=3 q=0.05 K=236: half-window max 1.000363 at b=0.2897
+same-side m1=2 q=0.01 K=123: half-window max 0.999005 at b=0.3679
+same-side m1=3 q=0.01 K=123: half-window max 0.996525 at b=0.3897

@@ -1,0 +1,2 @@
+cells=140183 chunks=17678 resumed=0 todo=17678
+K=220 m1=2 q=1/20 mu=4.563563 b=0.271154 delta=0.0001 Ymax=7.0 mode=mid: cells=140183 dropped=0 Delta=0.000e+00 adj=0.000e+00 FDR midpoint = 5.00008061679e-02  FDR/q = 1.0000161234  (78s)

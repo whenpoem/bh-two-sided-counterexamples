@@ -1,0 +1,11 @@
+K=6 m1=1: max window bound 0.97712 at q=3.05e-01 b=1.0000  (grid best 0.91906 at 1e-0.5 b=0.9995)
+K=7 m1=2: max window bound 0.93505 at q=4.30e-01 b=1.0000  (grid best 0.87811 at 1e-0.5 b=0.9995)
+K=7 m1=1: max window bound 0.97980 at q=4.29e-01 b=1.0000  (grid best 0.92160 at 1e-0.5 b=0.9995)
+K=8 m1=2: max window bound 0.94883 at q=4.58e-01 b=1.0000  (grid best 0.89136 at 1e-0.5 b=0.9995)
+K=8 m1=1: max window bound 0.92538 at q=1.12e-41 b=0.9557  (grid best 0.92448 at 1e-40.0 b=0.95)
+K=9 m1=2: max window bound 0.95646 at q=3.27e-01 b=1.0000  (grid best 0.89685 at 1e-0.5 b=0.9995)
+K=10 m1=3: max window bound 0.92892 at q=3.56e-01 b=1.0000  (grid best 0.87002 at 1e-0.5 b=0.9995)
+K=9 m1=1: max window bound 0.93902 at q=1.47e-39 b=0.9514  (grid best 0.93850 at 1e-40.0 b=0.95)
+K=10 m1=2: max window bound 0.96379 at q=3.27e-01 b=1.0000  (grid best 0.90363 at 1e-0.5 b=0.9995)
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 3.67 MiB for an array with shape (43758, 11) and data type float64
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 3.67 MiB for an array with shape (43758, 11) and data type float64

@@ -1,0 +1,22 @@
+== G0 G1 Kp = 1 1 0
+obj=1.15379 full=1.15379 q=0.0040 pis=[0.989 0.011] mus=[0.    2.827] bs=[0.26  0.362]
+obj=1.11262 full=1.11262 q=0.0085 pis=[0.9614 0.0386] mus=[0.    2.715] bs=[ 0.28  -0.383]
+obj=1.10171 full=1.10171 q=0.0290 pis=[0.9846 0.0154] mus=[0.    2.755] bs=[-0.236  0.416]
+obj=1.08923 full=1.08923 q=0.0128 pis=[0.9975 0.0025] mus=[0.    4.944] bs=[ 0.339 -0.657]
+obj=1.03770 full=1.03770 q=0.2947 pis=[0.9889 0.0111] mus=[0.    2.615] bs=[ 0.136 -0.5  ]
+obj=1.03416 full=1.03416 q=0.1952 pis=[0.9708 0.0292] mus=[0.    1.502] bs=[0.125 0.292]
+== G0 G1 Kp = 1 2 0
+PermissionError: [WinError 5] 拒绝访问。
+PermissionError: [WinError 5] 拒绝访问。
+PermissionError: [WinError 5] 拒绝访问。
+PermissionError: [WinError 5] 拒绝访问。
+PermissionError: [WinError 5] 拒绝访问。
+== G0 G1 Kp = 2 1 0
+PermissionError: [WinError 5] 拒绝访问。
+PermissionError: [WinError 5] 拒绝访问。
+PermissionError: [WinError 5] 拒绝访问。
+PermissionError: [WinError 5] 拒绝访问。
+PermissionError: [WinError 5] 拒绝访问。
+PermissionError: [WinError 5] 拒绝访问。
+PermissionError: [WinError 5] 拒绝访问。
+PermissionError: [WinError 5] 拒绝访问。

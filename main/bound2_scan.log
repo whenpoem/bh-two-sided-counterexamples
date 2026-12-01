@@ -1,0 +1,7 @@
+K=5: max refined bound 0.95780 (grid 0.93177) at q=6.026e-01, b=1.0000
+K=6: max refined bound 0.98209 (grid 0.97385) at q=5.584e-21, b=0.9535
+K=7: max refined bound 1.02077 (grid 1.00998) at q=2.632e-28, b=0.9631
+K=8: max refined bound 1.05061 (grid 1.03910) at q=1.443e-28, b=0.9617
+K=9: max refined bound 1.07482 (grid 1.06287) at q=6.177e-28, b=0.9594
+K=10: max refined bound 1.09514 (grid 1.08258) at q=1.206e-28, b=0.9592
+K=12: max refined bound 1.12735 (grid 1.11394) at q=4.458e-29, b=0.9579
