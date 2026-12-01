@@ -38,4 +38,4 @@ The per-cell checkpoint files written by these runs (`certarb_*.chk`, up to 125 
 
 ## AI use
 
-The research direction was determined entirely by the author. Claude Opus 5.5 (Anthropic) conducted autonomous thought experiments, wrote the numerical code, and carried out computations. The manuscript was primarily written by the author, with Gemini 4 Neon (Google) assisting in polishing portions of the English phrasing. The author has checked and understood all proofs and computations and takes full responsibility for its content.
+The author selected this problem from a set of candidate research directions and directed the project. The constructions, proofs, code, and computations were carried out by Claude Opus 5.5 (Anthropic). The manuscript was drafted with the assistance of Gemini 4 Neon (Google). The author has checked all proofs and computations, revised the manuscript, and takes full responsibility for its content.
